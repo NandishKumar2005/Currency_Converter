@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CURRENCY CONVERTER</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>CURRENCY
+      CONVERTER</h1>
+    <form>
+      <div class="amount">
+        <p>ENTER AMOUNT</p>
+        <input id="amount" name="amount" value="100" type="text" placeholder="Enter amount" />
+      </div>
+      <div class="dropdown">
+        <div class="from">
+          <p>FROM</p>
+          <div class="select-container">
+            <img src="https://flagsapi.com/US/flat/64.png" alt="US flag">
+            <select id="from" name="from" aria-label="From currency"></select>
+          </div>
+        </div>
+
+        <i class="fa fa-exchange" aria-hidden="true"></i>
+
+        <div class="to">
+          <p>TO</p>
+          <div class="select-container">
+            <img src="https://flagsapi.com/IN/flat/64.png" alt="India flag">
+            <select id="to" name="to" aria-label="To currency"></select>
+          </div>
+        </div>
+      </div>
+
+      <div class="msg">1USD=80INR</div>
+      <button type="button">Get Exchange Rates</button>
+    </form>
+  </div>
+  <noscript>
+    <p>Please enable JavaScript to use this currency converter.</p>
+  </noscript>
+  <script src="codes.js"></script>
+  <script src="currency.js"></script>
+
+</body>
+
+</html>
+
+
+
+
+
